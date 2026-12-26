@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lifting: privacy</title>
+<style>
+:root { color-scheme: light dark; }
+body { font: 17px/1.55 system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { line-height: 1.15; } h2 { font-size: 1.15rem; margin-top: 2rem; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<h1>Lifting: privacy</h1>
+<p>Lifting is a personal iPhone app for logging strength training, used by a few people who know each other. It isn’t a business. It has no adverts and no tracking, and nobody’s data is sold.</p>
+
+<h2>What’s kept, and where</h2>
+<ul>
+<li>Your workouts, plan, notes, meals, journal, chats with the coach and settings are kept on your iPhone and in your own account on a private database, hosted by Supabase. Each person can only read their own, apart from what you choose to share in a gym challenge.</li>
+<li>You sign in with Apple. Your name and the email address that Apple gives are kept with your account.</li>
+<li>If you turn on notifications for a gym challenge, they’re sent through Expo and Apple.</li>
+</ul>
+
+<h2>Whoop</h2>
+<ul>
+<li>You choose whether to connect Whoop, and sign in on Whoop’s own page. Lifting asks to read your recovery, sleep and daily strain, and nothing else.</li>
+<li>Those go from Whoop straight to your iPhone. They’re only held while the app is open. They aren’t saved, and they never go to our database.</li>
+<li>Your Whoop sign-in is kept, encrypted, in your iPhone’s Keychain. Our server passes it on when it needs renewing, and doesn’t keep it.</li>
+<li>Nobody else who uses the app can see your Whoop data.</li>
+</ul>
+
+<h2>The coach</h2>
+<ul>
+<li>The coach uses Claude, made by Anthropic. When you ask it something, or it updates your plan, your message, plan, workouts, notes and food go to Anthropic. Our server passes them on and doesn’t keep them.</li>
+<li>Your Whoop data, runs and journal are each left out unless you say yes to sharing that one with the coach. You can change your mind in Settings.</li>
+<li>For Whoop, that’s the last 14 days and your averages. What the coach writes about them stays in your chat until you clear it.</li>
+<li>Meal photos, and screenshots you send the coach, also go to Anthropic.</li>
+</ul>
+
+<h2>Apple Health</h2>
+<p>If you say yes, Lifting reads your runs and Peloton workouts from Apple Health. It never writes there. Runs aren’t saved, but in a gym challenge the day and minutes of a workout are.</p>
+
+<h2>Leaving</h2>
+<ul>
+<li>To disconnect Whoop: Settings, then Whoop, then Disconnect. This ends Lifting’s access and deletes the sign-in.</li>
+<li>To delete what’s stored: Settings, then Data, then Delete everything. That also disconnects Whoop. Your sign-in itself, with your name and email address, stays until you ask for it to be removed.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>Questions, or to have your sign-in removed: <a href="mailto:hummus_herders.5y@icloud.com">hummus_herders.5y@icloud.com</a></p>
+<p><small>Last changed 26 December 2026.</small></p>
+</body>
+</html>
