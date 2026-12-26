@@ -19,22 +19,23 @@ li { margin: .4rem 0; }
 <ul>
 <li>Your workouts, plan, notes, meals, journal, chats with the coach and settings are kept on your iPhone and in your own account on a private database, hosted by Supabase. Each person can only read their own, apart from what you choose to share in a gym challenge.</li>
 <li>You sign in with Apple. Your name and the email address that Apple gives are kept with your account.</li>
-<li>If you turn on notifications for a gym challenge, they’re sent through Expo and Apple.</li>
+<li>If you turn on notifications for a gym challenge, they’re sent through Expo and Apple. A journal reminder is set by your iPhone itself, and doesn’t say what’s in your journal.</li>
 </ul>
 
 <h2>Whoop</h2>
 <ul>
-<li>You choose whether to connect Whoop, and sign in on Whoop’s own page. Lifting asks to read your recovery, sleep, strain and workouts, and nothing else. From workouts, it shows strain and heart rate.</li>
-<li>Those go from Whoop straight to your iPhone. They’re only held while the app is open. They aren’t saved, and they never go to our database.</li>
+<li>You choose whether to connect Whoop, and sign in on Whoop’s own page. Lifting asks to read your recovery, sleep, strain and workouts, and nothing else. From workouts, it shows what each one was, when, how long and how far, with its strain and heart rate.</li>
+<li>Those go from Whoop straight to your iPhone. They’re only held while the app is open. They aren’t saved, and they never go to our database. The one exception is up to you: if you tap to add a workout to a gym challenge, what it was and its minutes are saved there, and the other person sees them.</li>
 <li>Your Whoop sign-in is kept, encrypted, in your iPhone’s Keychain. Our server passes it on when it needs renewing, and doesn’t keep it.</li>
-<li>Nobody else who uses the app can see your Whoop data.</li>
+<li>Apart from a workout you add to a challenge, nobody else who uses the app can see your Whoop data.</li>
 </ul>
 
 <h2>The coach</h2>
 <ul>
 <li>The coach uses Claude, made by Anthropic. When you ask it something, or it updates your plan, your message, plan, workouts, notes and food go to Anthropic. Our server passes them on and doesn’t keep them.</li>
-<li>Your Whoop data, runs and journal are each left out unless you say yes to sharing that one with the coach. You can change your mind in Settings.</li>
-<li>For Whoop, that’s your recovery, sleep and daily strain for the last 14 days, and your averages. The strain and heart rate of each workout aren’t sent. What the coach writes about them stays in your chat until you clear it.</li>
+<li>If you say yes to a message each day, the same things go to Anthropic the first time you open Analysis that day, to write it. The message is kept only on your iPhone, until the next day’s takes its place. If you reply to it, it goes into your chat with your question.</li>
+<li>Your recovery from Whoop, your other workouts from Whoop, your runs and your journal are each left out unless you say yes to sharing that one with the coach. You can change your mind in Settings.</li>
+<li>Recovery means your recovery, sleep and daily strain for the last 14 days, and your averages. Other workouts means rides, hikes, classes and the like from the last 14 days: the day, what it was, the minutes and the strain. The heart rate from a workout is never sent. What the coach writes about them stays in your chat until you clear it.</li>
 <li>Meal photos, and screenshots you send the coach, also go to Anthropic.</li>
 </ul>
 
